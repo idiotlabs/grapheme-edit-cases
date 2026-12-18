@@ -1,0 +1,3117 @@
+{
+  "sentences": [
+    {
+      "id": "developer",
+      "graphemes": [
+        "H",
+        "e",
+        "l",
+        "l",
+        "o",
+        " ",
+        "👩🏽‍💻",
+        "!"
+      ]
+    },
+    {
+      "id": "flag",
+      "graphemes": [
+        "M",
+        "e",
+        "e",
+        "t",
+        " ",
+        "🇰🇷",
+        " ",
+        "t",
+        "o",
+        "d",
+        "a",
+        "y",
+        "."
+      ]
+    },
+    {
+      "id": "family",
+      "graphemes": [
+        "F",
+        "a",
+        "m",
+        "i",
+        "l",
+        "y",
+        " ",
+        "👨‍👩‍👧‍👦",
+        " ",
+        "p",
+        "h",
+        "o",
+        "t",
+        "o",
+        "."
+      ]
+    },
+    {
+      "id": "coffee",
+      "graphemes": [
+        "C",
+        "o",
+        "f",
+        "f",
+        "e",
+        "e",
+        " ",
+        "☕️",
+        " ",
+        "i",
+        "s",
+        " ",
+        "r",
+        "e",
+        "a",
+        "d",
+        "y",
+        "."
+      ]
+    },
+    {
+      "id": "accent",
+      "graphemes": [
+        "C",
+        "a",
+        "f",
+        "e",
+        " ",
+        "é",
+        " ",
+        "m",
+        "e",
+        "n",
+        "u",
+        "."
+      ]
+    },
+    {
+      "id": "hangul",
+      "graphemes": [
+        "오",
+        "늘",
+        " ",
+        "한",
+        " ",
+        "글",
+        "을",
+        " ",
+        "써",
+        "요",
+        "."
+      ]
+    },
+    {
+      "id": "thumb",
+      "graphemes": [
+        "새",
+        " ",
+        "표",
+        "정",
+        " ",
+        "👍🏽",
+        " ",
+        "봤",
+        "어",
+        "."
+      ]
+    },
+    {
+      "id": "kana",
+      "graphemes": [
+        "か",
+        "な",
+        " ",
+        "が",
+        " ",
+        "の",
+        "例",
+        "。"
+      ]
+    },
+    {
+      "id": "arabic",
+      "graphemes": [
+        "ه",
+        "ذ",
+        "ا",
+        " ",
+        "نَ",
+        " ",
+        "ه",
+        "ن",
+        "ا",
+        "."
+      ]
+    },
+    {
+      "id": "keycap",
+      "graphemes": [
+        "P",
+        "r",
+        "e",
+        "s",
+        "s",
+        " ",
+        "1️⃣",
+        " ",
+        "n",
+        "o",
+        "w",
+        "."
+      ]
+    },
+    {
+      "id": "newline",
+      "graphemes": [
+        "L",
+        "i",
+        "n",
+        "e",
+        " ",
+        "o",
+        "n",
+        "e",
+        "\r\n",
+        "L",
+        "i",
+        "n",
+        "e",
+        " ",
+        "t",
+        "w",
+        "o"
+      ]
+    },
+    {
+      "id": "rainbow",
+      "graphemes": [
+        "F",
+        "l",
+        "a",
+        "g",
+        " ",
+        "🏳️‍🌈",
+        " ",
+        "w",
+        "a",
+        "v",
+        "e",
+        "s",
+        "."
+      ]
+    },
+    {
+      "id": "devanagari",
+      "graphemes": [
+        "R",
+        "e",
+        "a",
+        "d",
+        " ",
+        "कि",
+        " ",
+        "a",
+        "l",
+        "o",
+        "u",
+        "d",
+        "."
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "developer-grapheme-left",
+      "sentenceId": "developer",
+      "profile": "grapheme",
+      "input": {
+        "text": "Hello 👩🏽‍💻!",
+        "cursor": {
+          "utf8": 21,
+          "utf16": 13
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Hello 👩🏽‍💻!",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "developer-grapheme-right",
+      "sentenceId": "developer",
+      "profile": "grapheme",
+      "input": {
+        "text": "Hello 👩🏽‍💻!",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Hello 👩🏽‍💻!",
+        "cursor": {
+          "utf8": 21,
+          "utf16": 13
+        }
+      }
+    },
+    {
+      "id": "developer-grapheme-backspace",
+      "sentenceId": "developer",
+      "profile": "grapheme",
+      "input": {
+        "text": "Hello 👩🏽‍💻!",
+        "cursor": {
+          "utf8": 21,
+          "utf16": 13
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Hello !",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "developer-grapheme-delete",
+      "sentenceId": "developer",
+      "profile": "grapheme",
+      "input": {
+        "text": "Hello 👩🏽‍💻!",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Hello !",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "developer-grapheme-limit",
+      "sentenceId": "developer",
+      "profile": "grapheme",
+      "input": {
+        "text": "Hello 👩🏽‍💻!",
+        "cursor": {
+          "utf8": 21,
+          "utf16": 13
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 7
+      },
+      "expected": {
+        "text": "Hello 👩🏽‍💻",
+        "cursor": {
+          "utf8": 21,
+          "utf16": 13
+        }
+      }
+    },
+    {
+      "id": "developer-codepoint-left",
+      "sentenceId": "developer",
+      "profile": "codepoint",
+      "input": {
+        "text": "Hello 👩🏽‍💻!",
+        "cursor": {
+          "utf8": 21,
+          "utf16": 13
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Hello 👩🏽‍💻!",
+        "cursor": {
+          "utf8": 17,
+          "utf16": 11
+        }
+      }
+    },
+    {
+      "id": "developer-codepoint-right",
+      "sentenceId": "developer",
+      "profile": "codepoint",
+      "input": {
+        "text": "Hello 👩🏽‍💻!",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Hello 👩🏽‍💻!",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 8
+        }
+      }
+    },
+    {
+      "id": "developer-codepoint-backspace",
+      "sentenceId": "developer",
+      "profile": "codepoint",
+      "input": {
+        "text": "Hello 👩🏽‍💻!",
+        "cursor": {
+          "utf8": 21,
+          "utf16": 13
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Hello 👩🏽‍!",
+        "cursor": {
+          "utf8": 17,
+          "utf16": 11
+        }
+      }
+    },
+    {
+      "id": "developer-codepoint-delete",
+      "sentenceId": "developer",
+      "profile": "codepoint",
+      "input": {
+        "text": "Hello 👩🏽‍💻!",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Hello 🏽‍💻!",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "developer-codepoint-limit",
+      "sentenceId": "developer",
+      "profile": "codepoint",
+      "input": {
+        "text": "Hello 👩🏽‍💻!",
+        "cursor": {
+          "utf8": 21,
+          "utf16": 13
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 7
+      },
+      "expected": {
+        "text": "Hello 👩",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 8
+        }
+      }
+    },
+    {
+      "id": "flag-grapheme-left",
+      "sentenceId": "flag",
+      "profile": "grapheme",
+      "input": {
+        "text": "Meet 🇰🇷 today.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Meet 🇰🇷 today.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "flag-grapheme-right",
+      "sentenceId": "flag",
+      "profile": "grapheme",
+      "input": {
+        "text": "Meet 🇰🇷 today.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Meet 🇰🇷 today.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      }
+    },
+    {
+      "id": "flag-grapheme-backspace",
+      "sentenceId": "flag",
+      "profile": "grapheme",
+      "input": {
+        "text": "Meet 🇰🇷 today.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Meet  today.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "flag-grapheme-delete",
+      "sentenceId": "flag",
+      "profile": "grapheme",
+      "input": {
+        "text": "Meet 🇰🇷 today.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Meet  today.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "flag-grapheme-limit",
+      "sentenceId": "flag",
+      "profile": "grapheme",
+      "input": {
+        "text": "Meet 🇰🇷 today.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 6
+      },
+      "expected": {
+        "text": "Meet 🇰🇷",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      }
+    },
+    {
+      "id": "flag-codepoint-left",
+      "sentenceId": "flag",
+      "profile": "codepoint",
+      "input": {
+        "text": "Meet 🇰🇷 today.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Meet 🇰🇷 today.",
+        "cursor": {
+          "utf8": 9,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "flag-codepoint-right",
+      "sentenceId": "flag",
+      "profile": "codepoint",
+      "input": {
+        "text": "Meet 🇰🇷 today.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Meet 🇰🇷 today.",
+        "cursor": {
+          "utf8": 9,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "flag-codepoint-backspace",
+      "sentenceId": "flag",
+      "profile": "codepoint",
+      "input": {
+        "text": "Meet 🇰🇷 today.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Meet 🇰 today.",
+        "cursor": {
+          "utf8": 9,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "flag-codepoint-delete",
+      "sentenceId": "flag",
+      "profile": "codepoint",
+      "input": {
+        "text": "Meet 🇰🇷 today.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Meet 🇷 today.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "flag-codepoint-limit",
+      "sentenceId": "flag",
+      "profile": "codepoint",
+      "input": {
+        "text": "Meet 🇰🇷 today.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 6
+      },
+      "expected": {
+        "text": "Meet 🇰",
+        "cursor": {
+          "utf8": 9,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "family-grapheme-left",
+      "sentenceId": "family",
+      "profile": "grapheme",
+      "input": {
+        "text": "Family 👨‍👩‍👧‍👦 photo.",
+        "cursor": {
+          "utf8": 32,
+          "utf16": 18
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Family 👨‍👩‍👧‍👦 photo.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "family-grapheme-right",
+      "sentenceId": "family",
+      "profile": "grapheme",
+      "input": {
+        "text": "Family 👨‍👩‍👧‍👦 photo.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Family 👨‍👩‍👧‍👦 photo.",
+        "cursor": {
+          "utf8": 32,
+          "utf16": 18
+        }
+      }
+    },
+    {
+      "id": "family-grapheme-backspace",
+      "sentenceId": "family",
+      "profile": "grapheme",
+      "input": {
+        "text": "Family 👨‍👩‍👧‍👦 photo.",
+        "cursor": {
+          "utf8": 32,
+          "utf16": 18
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Family  photo.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "family-grapheme-delete",
+      "sentenceId": "family",
+      "profile": "grapheme",
+      "input": {
+        "text": "Family 👨‍👩‍👧‍👦 photo.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Family  photo.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "family-grapheme-limit",
+      "sentenceId": "family",
+      "profile": "grapheme",
+      "input": {
+        "text": "Family 👨‍👩‍👧‍👦 photo.",
+        "cursor": {
+          "utf8": 32,
+          "utf16": 18
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 8
+      },
+      "expected": {
+        "text": "Family 👨‍👩‍👧‍👦",
+        "cursor": {
+          "utf8": 32,
+          "utf16": 18
+        }
+      }
+    },
+    {
+      "id": "family-codepoint-left",
+      "sentenceId": "family",
+      "profile": "codepoint",
+      "input": {
+        "text": "Family 👨‍👩‍👧‍👦 photo.",
+        "cursor": {
+          "utf8": 32,
+          "utf16": 18
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Family 👨‍👩‍👧‍👦 photo.",
+        "cursor": {
+          "utf8": 28,
+          "utf16": 16
+        }
+      }
+    },
+    {
+      "id": "family-codepoint-right",
+      "sentenceId": "family",
+      "profile": "codepoint",
+      "input": {
+        "text": "Family 👨‍👩‍👧‍👦 photo.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Family 👨‍👩‍👧‍👦 photo.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 9
+        }
+      }
+    },
+    {
+      "id": "family-codepoint-backspace",
+      "sentenceId": "family",
+      "profile": "codepoint",
+      "input": {
+        "text": "Family 👨‍👩‍👧‍👦 photo.",
+        "cursor": {
+          "utf8": 32,
+          "utf16": 18
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Family 👨‍👩‍👧‍ photo.",
+        "cursor": {
+          "utf8": 28,
+          "utf16": 16
+        }
+      }
+    },
+    {
+      "id": "family-codepoint-delete",
+      "sentenceId": "family",
+      "profile": "codepoint",
+      "input": {
+        "text": "Family 👨‍👩‍👧‍👦 photo.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Family ‍👩‍👧‍👦 photo.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "family-codepoint-limit",
+      "sentenceId": "family",
+      "profile": "codepoint",
+      "input": {
+        "text": "Family 👨‍👩‍👧‍👦 photo.",
+        "cursor": {
+          "utf8": 32,
+          "utf16": 18
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 8
+      },
+      "expected": {
+        "text": "Family 👨",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 9
+        }
+      }
+    },
+    {
+      "id": "coffee-grapheme-left",
+      "sentenceId": "coffee",
+      "profile": "grapheme",
+      "input": {
+        "text": "Coffee ☕️ is ready.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Coffee ☕️ is ready.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "coffee-grapheme-right",
+      "sentenceId": "coffee",
+      "profile": "grapheme",
+      "input": {
+        "text": "Coffee ☕️ is ready.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Coffee ☕️ is ready.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      }
+    },
+    {
+      "id": "coffee-grapheme-backspace",
+      "sentenceId": "coffee",
+      "profile": "grapheme",
+      "input": {
+        "text": "Coffee ☕️ is ready.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Coffee  is ready.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "coffee-grapheme-delete",
+      "sentenceId": "coffee",
+      "profile": "grapheme",
+      "input": {
+        "text": "Coffee ☕️ is ready.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Coffee  is ready.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "coffee-grapheme-limit",
+      "sentenceId": "coffee",
+      "profile": "grapheme",
+      "input": {
+        "text": "Coffee ☕️ is ready.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 8
+      },
+      "expected": {
+        "text": "Coffee ☕️",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      }
+    },
+    {
+      "id": "coffee-codepoint-left",
+      "sentenceId": "coffee",
+      "profile": "codepoint",
+      "input": {
+        "text": "Coffee ☕️ is ready.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Coffee ☕️ is ready.",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 8
+        }
+      }
+    },
+    {
+      "id": "coffee-codepoint-right",
+      "sentenceId": "coffee",
+      "profile": "codepoint",
+      "input": {
+        "text": "Coffee ☕️ is ready.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Coffee ☕️ is ready.",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 8
+        }
+      }
+    },
+    {
+      "id": "coffee-codepoint-backspace",
+      "sentenceId": "coffee",
+      "profile": "codepoint",
+      "input": {
+        "text": "Coffee ☕️ is ready.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Coffee ☕ is ready.",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 8
+        }
+      }
+    },
+    {
+      "id": "coffee-codepoint-delete",
+      "sentenceId": "coffee",
+      "profile": "codepoint",
+      "input": {
+        "text": "Coffee ☕️ is ready.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Coffee ️ is ready.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "coffee-codepoint-limit",
+      "sentenceId": "coffee",
+      "profile": "codepoint",
+      "input": {
+        "text": "Coffee ☕️ is ready.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 8
+      },
+      "expected": {
+        "text": "Coffee ☕",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 8
+        }
+      }
+    },
+    {
+      "id": "accent-grapheme-left",
+      "sentenceId": "accent",
+      "profile": "grapheme",
+      "input": {
+        "text": "Cafe é menu.",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Cafe é menu.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "accent-grapheme-right",
+      "sentenceId": "accent",
+      "profile": "grapheme",
+      "input": {
+        "text": "Cafe é menu.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Cafe é menu.",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "accent-grapheme-backspace",
+      "sentenceId": "accent",
+      "profile": "grapheme",
+      "input": {
+        "text": "Cafe é menu.",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Cafe  menu.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "accent-grapheme-delete",
+      "sentenceId": "accent",
+      "profile": "grapheme",
+      "input": {
+        "text": "Cafe é menu.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Cafe  menu.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "accent-grapheme-limit",
+      "sentenceId": "accent",
+      "profile": "grapheme",
+      "input": {
+        "text": "Cafe é menu.",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 6
+      },
+      "expected": {
+        "text": "Cafe é",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "accent-codepoint-left",
+      "sentenceId": "accent",
+      "profile": "codepoint",
+      "input": {
+        "text": "Cafe é menu.",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Cafe é menu.",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "accent-codepoint-right",
+      "sentenceId": "accent",
+      "profile": "codepoint",
+      "input": {
+        "text": "Cafe é menu.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Cafe é menu.",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "accent-codepoint-backspace",
+      "sentenceId": "accent",
+      "profile": "codepoint",
+      "input": {
+        "text": "Cafe é menu.",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Cafe e menu.",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "accent-codepoint-delete",
+      "sentenceId": "accent",
+      "profile": "codepoint",
+      "input": {
+        "text": "Cafe é menu.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Cafe ́ menu.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "accent-codepoint-limit",
+      "sentenceId": "accent",
+      "profile": "codepoint",
+      "input": {
+        "text": "Cafe é menu.",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 6
+      },
+      "expected": {
+        "text": "Cafe e",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "hangul-grapheme-left",
+      "sentenceId": "hangul",
+      "profile": "grapheme",
+      "input": {
+        "text": "오늘 한 글을 써요.",
+        "cursor": {
+          "utf8": 16,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "오늘 한 글을 써요.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 3
+        }
+      }
+    },
+    {
+      "id": "hangul-grapheme-right",
+      "sentenceId": "hangul",
+      "profile": "grapheme",
+      "input": {
+        "text": "오늘 한 글을 써요.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 3
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "오늘 한 글을 써요.",
+        "cursor": {
+          "utf8": 16,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "hangul-grapheme-backspace",
+      "sentenceId": "hangul",
+      "profile": "grapheme",
+      "input": {
+        "text": "오늘 한 글을 써요.",
+        "cursor": {
+          "utf8": 16,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "오늘  글을 써요.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 3
+        }
+      }
+    },
+    {
+      "id": "hangul-grapheme-delete",
+      "sentenceId": "hangul",
+      "profile": "grapheme",
+      "input": {
+        "text": "오늘 한 글을 써요.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 3
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "오늘  글을 써요.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 3
+        }
+      }
+    },
+    {
+      "id": "hangul-grapheme-limit",
+      "sentenceId": "hangul",
+      "profile": "grapheme",
+      "input": {
+        "text": "오늘 한 글을 써요.",
+        "cursor": {
+          "utf8": 16,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 4
+      },
+      "expected": {
+        "text": "오늘 한",
+        "cursor": {
+          "utf8": 16,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "hangul-codepoint-left",
+      "sentenceId": "hangul",
+      "profile": "codepoint",
+      "input": {
+        "text": "오늘 한 글을 써요.",
+        "cursor": {
+          "utf8": 16,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "오늘 한 글을 써요.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "hangul-codepoint-right",
+      "sentenceId": "hangul",
+      "profile": "codepoint",
+      "input": {
+        "text": "오늘 한 글을 써요.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 3
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "오늘 한 글을 써요.",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 4
+        }
+      }
+    },
+    {
+      "id": "hangul-codepoint-backspace",
+      "sentenceId": "hangul",
+      "profile": "codepoint",
+      "input": {
+        "text": "오늘 한 글을 써요.",
+        "cursor": {
+          "utf8": 16,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "오늘 하 글을 써요.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "hangul-codepoint-delete",
+      "sentenceId": "hangul",
+      "profile": "codepoint",
+      "input": {
+        "text": "오늘 한 글을 써요.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 3
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "오늘 ᅡᆫ 글을 써요.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 3
+        }
+      }
+    },
+    {
+      "id": "hangul-codepoint-limit",
+      "sentenceId": "hangul",
+      "profile": "codepoint",
+      "input": {
+        "text": "오늘 한 글을 써요.",
+        "cursor": {
+          "utf8": 16,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 4
+      },
+      "expected": {
+        "text": "오늘 ᄒ",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 4
+        }
+      }
+    },
+    {
+      "id": "thumb-grapheme-left",
+      "sentenceId": "thumb",
+      "profile": "grapheme",
+      "input": {
+        "text": "새 표정 👍🏽 봤어.",
+        "cursor": {
+          "utf8": 19,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "새 표정 👍🏽 봤어.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "thumb-grapheme-right",
+      "sentenceId": "thumb",
+      "profile": "grapheme",
+      "input": {
+        "text": "새 표정 👍🏽 봤어.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "새 표정 👍🏽 봤어.",
+        "cursor": {
+          "utf8": 19,
+          "utf16": 9
+        }
+      }
+    },
+    {
+      "id": "thumb-grapheme-backspace",
+      "sentenceId": "thumb",
+      "profile": "grapheme",
+      "input": {
+        "text": "새 표정 👍🏽 봤어.",
+        "cursor": {
+          "utf8": 19,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "새 표정  봤어.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "thumb-grapheme-delete",
+      "sentenceId": "thumb",
+      "profile": "grapheme",
+      "input": {
+        "text": "새 표정 👍🏽 봤어.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "새 표정  봤어.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "thumb-grapheme-limit",
+      "sentenceId": "thumb",
+      "profile": "grapheme",
+      "input": {
+        "text": "새 표정 👍🏽 봤어.",
+        "cursor": {
+          "utf8": 19,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 6
+      },
+      "expected": {
+        "text": "새 표정 👍🏽",
+        "cursor": {
+          "utf8": 19,
+          "utf16": 9
+        }
+      }
+    },
+    {
+      "id": "thumb-codepoint-left",
+      "sentenceId": "thumb",
+      "profile": "codepoint",
+      "input": {
+        "text": "새 표정 👍🏽 봤어.",
+        "cursor": {
+          "utf8": 19,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "새 표정 👍🏽 봤어.",
+        "cursor": {
+          "utf8": 15,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "thumb-codepoint-right",
+      "sentenceId": "thumb",
+      "profile": "codepoint",
+      "input": {
+        "text": "새 표정 👍🏽 봤어.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "새 표정 👍🏽 봤어.",
+        "cursor": {
+          "utf8": 15,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "thumb-codepoint-backspace",
+      "sentenceId": "thumb",
+      "profile": "codepoint",
+      "input": {
+        "text": "새 표정 👍🏽 봤어.",
+        "cursor": {
+          "utf8": 19,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "새 표정 👍 봤어.",
+        "cursor": {
+          "utf8": 15,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "thumb-codepoint-delete",
+      "sentenceId": "thumb",
+      "profile": "codepoint",
+      "input": {
+        "text": "새 표정 👍🏽 봤어.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "새 표정 🏽 봤어.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "thumb-codepoint-limit",
+      "sentenceId": "thumb",
+      "profile": "codepoint",
+      "input": {
+        "text": "새 표정 👍🏽 봤어.",
+        "cursor": {
+          "utf8": 19,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 6
+      },
+      "expected": {
+        "text": "새 표정 👍",
+        "cursor": {
+          "utf8": 15,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "kana-grapheme-left",
+      "sentenceId": "kana",
+      "profile": "grapheme",
+      "input": {
+        "text": "かな が の例。",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "かな が の例。",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 3
+        }
+      }
+    },
+    {
+      "id": "kana-grapheme-right",
+      "sentenceId": "kana",
+      "profile": "grapheme",
+      "input": {
+        "text": "かな が の例。",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 3
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "かな が の例。",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "kana-grapheme-backspace",
+      "sentenceId": "kana",
+      "profile": "grapheme",
+      "input": {
+        "text": "かな が の例。",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "かな  の例。",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 3
+        }
+      }
+    },
+    {
+      "id": "kana-grapheme-delete",
+      "sentenceId": "kana",
+      "profile": "grapheme",
+      "input": {
+        "text": "かな が の例。",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 3
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "かな  の例。",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 3
+        }
+      }
+    },
+    {
+      "id": "kana-grapheme-limit",
+      "sentenceId": "kana",
+      "profile": "grapheme",
+      "input": {
+        "text": "かな が の例。",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 4
+      },
+      "expected": {
+        "text": "かな が",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "kana-codepoint-left",
+      "sentenceId": "kana",
+      "profile": "codepoint",
+      "input": {
+        "text": "かな が の例。",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "かな が の例。",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 4
+        }
+      }
+    },
+    {
+      "id": "kana-codepoint-right",
+      "sentenceId": "kana",
+      "profile": "codepoint",
+      "input": {
+        "text": "かな が の例。",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 3
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "かな が の例。",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 4
+        }
+      }
+    },
+    {
+      "id": "kana-codepoint-backspace",
+      "sentenceId": "kana",
+      "profile": "codepoint",
+      "input": {
+        "text": "かな が の例。",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "かな か の例。",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 4
+        }
+      }
+    },
+    {
+      "id": "kana-codepoint-delete",
+      "sentenceId": "kana",
+      "profile": "codepoint",
+      "input": {
+        "text": "かな が の例。",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 3
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "かな ゙ の例。",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 3
+        }
+      }
+    },
+    {
+      "id": "kana-codepoint-limit",
+      "sentenceId": "kana",
+      "profile": "codepoint",
+      "input": {
+        "text": "かな が の例。",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 4
+      },
+      "expected": {
+        "text": "かな か",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 4
+        }
+      }
+    },
+    {
+      "id": "arabic-grapheme-left",
+      "sentenceId": "arabic",
+      "profile": "grapheme",
+      "input": {
+        "text": "هذا نَ هنا.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "هذا نَ هنا.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 4
+        }
+      }
+    },
+    {
+      "id": "arabic-grapheme-right",
+      "sentenceId": "arabic",
+      "profile": "grapheme",
+      "input": {
+        "text": "هذا نَ هنا.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 4
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "هذا نَ هنا.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "arabic-grapheme-backspace",
+      "sentenceId": "arabic",
+      "profile": "grapheme",
+      "input": {
+        "text": "هذا نَ هنا.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "هذا  هنا.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 4
+        }
+      }
+    },
+    {
+      "id": "arabic-grapheme-delete",
+      "sentenceId": "arabic",
+      "profile": "grapheme",
+      "input": {
+        "text": "هذا نَ هنا.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 4
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "هذا  هنا.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 4
+        }
+      }
+    },
+    {
+      "id": "arabic-grapheme-limit",
+      "sentenceId": "arabic",
+      "profile": "grapheme",
+      "input": {
+        "text": "هذا نَ هنا.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 5
+      },
+      "expected": {
+        "text": "هذا نَ",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "arabic-codepoint-left",
+      "sentenceId": "arabic",
+      "profile": "codepoint",
+      "input": {
+        "text": "هذا نَ هنا.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "هذا نَ هنا.",
+        "cursor": {
+          "utf8": 9,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "arabic-codepoint-right",
+      "sentenceId": "arabic",
+      "profile": "codepoint",
+      "input": {
+        "text": "هذا نَ هنا.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 4
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "هذا نَ هنا.",
+        "cursor": {
+          "utf8": 9,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "arabic-codepoint-backspace",
+      "sentenceId": "arabic",
+      "profile": "codepoint",
+      "input": {
+        "text": "هذا نَ هنا.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "هذا ن هنا.",
+        "cursor": {
+          "utf8": 9,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "arabic-codepoint-delete",
+      "sentenceId": "arabic",
+      "profile": "codepoint",
+      "input": {
+        "text": "هذا نَ هنا.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 4
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "هذا َ هنا.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 4
+        }
+      }
+    },
+    {
+      "id": "arabic-codepoint-limit",
+      "sentenceId": "arabic",
+      "profile": "codepoint",
+      "input": {
+        "text": "هذا نَ هنا.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 5
+      },
+      "expected": {
+        "text": "هذا ن",
+        "cursor": {
+          "utf8": 9,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "keycap-grapheme-left",
+      "sentenceId": "keycap",
+      "profile": "grapheme",
+      "input": {
+        "text": "Press 1️⃣ now.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Press 1️⃣ now.",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "keycap-grapheme-right",
+      "sentenceId": "keycap",
+      "profile": "grapheme",
+      "input": {
+        "text": "Press 1️⃣ now.",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Press 1️⃣ now.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      }
+    },
+    {
+      "id": "keycap-grapheme-backspace",
+      "sentenceId": "keycap",
+      "profile": "grapheme",
+      "input": {
+        "text": "Press 1️⃣ now.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Press  now.",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "keycap-grapheme-delete",
+      "sentenceId": "keycap",
+      "profile": "grapheme",
+      "input": {
+        "text": "Press 1️⃣ now.",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Press  now.",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "keycap-grapheme-limit",
+      "sentenceId": "keycap",
+      "profile": "grapheme",
+      "input": {
+        "text": "Press 1️⃣ now.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 7
+      },
+      "expected": {
+        "text": "Press 1️⃣",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      }
+    },
+    {
+      "id": "keycap-codepoint-left",
+      "sentenceId": "keycap",
+      "profile": "codepoint",
+      "input": {
+        "text": "Press 1️⃣ now.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Press 1️⃣ now.",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 8
+        }
+      }
+    },
+    {
+      "id": "keycap-codepoint-right",
+      "sentenceId": "keycap",
+      "profile": "codepoint",
+      "input": {
+        "text": "Press 1️⃣ now.",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Press 1️⃣ now.",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "keycap-codepoint-backspace",
+      "sentenceId": "keycap",
+      "profile": "codepoint",
+      "input": {
+        "text": "Press 1️⃣ now.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Press 1️ now.",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 8
+        }
+      }
+    },
+    {
+      "id": "keycap-codepoint-delete",
+      "sentenceId": "keycap",
+      "profile": "codepoint",
+      "input": {
+        "text": "Press 1️⃣ now.",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Press ️⃣ now.",
+        "cursor": {
+          "utf8": 6,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "keycap-codepoint-limit",
+      "sentenceId": "keycap",
+      "profile": "codepoint",
+      "input": {
+        "text": "Press 1️⃣ now.",
+        "cursor": {
+          "utf8": 13,
+          "utf16": 9
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 7
+      },
+      "expected": {
+        "text": "Press 1",
+        "cursor": {
+          "utf8": 7,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "newline-grapheme-left",
+      "sentenceId": "newline",
+      "profile": "grapheme",
+      "input": {
+        "text": "Line one\r\nLine two",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 10
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Line one\r\nLine two",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 8
+        }
+      }
+    },
+    {
+      "id": "newline-grapheme-right",
+      "sentenceId": "newline",
+      "profile": "grapheme",
+      "input": {
+        "text": "Line one\r\nLine two",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 8
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Line one\r\nLine two",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 10
+        }
+      }
+    },
+    {
+      "id": "newline-grapheme-backspace",
+      "sentenceId": "newline",
+      "profile": "grapheme",
+      "input": {
+        "text": "Line one\r\nLine two",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 10
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Line oneLine two",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 8
+        }
+      }
+    },
+    {
+      "id": "newline-grapheme-delete",
+      "sentenceId": "newline",
+      "profile": "grapheme",
+      "input": {
+        "text": "Line one\r\nLine two",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 8
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Line oneLine two",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 8
+        }
+      }
+    },
+    {
+      "id": "newline-grapheme-limit",
+      "sentenceId": "newline",
+      "profile": "grapheme",
+      "input": {
+        "text": "Line one\r\nLine two",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 10
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 9
+      },
+      "expected": {
+        "text": "Line one\r\n",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 10
+        }
+      }
+    },
+    {
+      "id": "newline-codepoint-left",
+      "sentenceId": "newline",
+      "profile": "codepoint",
+      "input": {
+        "text": "Line one\r\nLine two",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 10
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Line one\r\nLine two",
+        "cursor": {
+          "utf8": 9,
+          "utf16": 9
+        }
+      }
+    },
+    {
+      "id": "newline-codepoint-right",
+      "sentenceId": "newline",
+      "profile": "codepoint",
+      "input": {
+        "text": "Line one\r\nLine two",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 8
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Line one\r\nLine two",
+        "cursor": {
+          "utf8": 9,
+          "utf16": 9
+        }
+      }
+    },
+    {
+      "id": "newline-codepoint-backspace",
+      "sentenceId": "newline",
+      "profile": "codepoint",
+      "input": {
+        "text": "Line one\r\nLine two",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 10
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Line one\rLine two",
+        "cursor": {
+          "utf8": 9,
+          "utf16": 9
+        }
+      }
+    },
+    {
+      "id": "newline-codepoint-delete",
+      "sentenceId": "newline",
+      "profile": "codepoint",
+      "input": {
+        "text": "Line one\r\nLine two",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 8
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Line one\nLine two",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 8
+        }
+      }
+    },
+    {
+      "id": "newline-codepoint-limit",
+      "sentenceId": "newline",
+      "profile": "codepoint",
+      "input": {
+        "text": "Line one\r\nLine two",
+        "cursor": {
+          "utf8": 10,
+          "utf16": 10
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 9
+      },
+      "expected": {
+        "text": "Line one\r",
+        "cursor": {
+          "utf8": 9,
+          "utf16": 9
+        }
+      }
+    },
+    {
+      "id": "rainbow-grapheme-left",
+      "sentenceId": "rainbow",
+      "profile": "grapheme",
+      "input": {
+        "text": "Flag 🏳️‍🌈 waves.",
+        "cursor": {
+          "utf8": 19,
+          "utf16": 11
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Flag 🏳️‍🌈 waves.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "rainbow-grapheme-right",
+      "sentenceId": "rainbow",
+      "profile": "grapheme",
+      "input": {
+        "text": "Flag 🏳️‍🌈 waves.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Flag 🏳️‍🌈 waves.",
+        "cursor": {
+          "utf8": 19,
+          "utf16": 11
+        }
+      }
+    },
+    {
+      "id": "rainbow-grapheme-backspace",
+      "sentenceId": "rainbow",
+      "profile": "grapheme",
+      "input": {
+        "text": "Flag 🏳️‍🌈 waves.",
+        "cursor": {
+          "utf8": 19,
+          "utf16": 11
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Flag  waves.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "rainbow-grapheme-delete",
+      "sentenceId": "rainbow",
+      "profile": "grapheme",
+      "input": {
+        "text": "Flag 🏳️‍🌈 waves.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Flag  waves.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "rainbow-grapheme-limit",
+      "sentenceId": "rainbow",
+      "profile": "grapheme",
+      "input": {
+        "text": "Flag 🏳️‍🌈 waves.",
+        "cursor": {
+          "utf8": 19,
+          "utf16": 11
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 6
+      },
+      "expected": {
+        "text": "Flag 🏳️‍🌈",
+        "cursor": {
+          "utf8": 19,
+          "utf16": 11
+        }
+      }
+    },
+    {
+      "id": "rainbow-codepoint-left",
+      "sentenceId": "rainbow",
+      "profile": "codepoint",
+      "input": {
+        "text": "Flag 🏳️‍🌈 waves.",
+        "cursor": {
+          "utf8": 19,
+          "utf16": 11
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Flag 🏳️‍🌈 waves.",
+        "cursor": {
+          "utf8": 15,
+          "utf16": 9
+        }
+      }
+    },
+    {
+      "id": "rainbow-codepoint-right",
+      "sentenceId": "rainbow",
+      "profile": "codepoint",
+      "input": {
+        "text": "Flag 🏳️‍🌈 waves.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Flag 🏳️‍🌈 waves.",
+        "cursor": {
+          "utf8": 9,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "rainbow-codepoint-backspace",
+      "sentenceId": "rainbow",
+      "profile": "codepoint",
+      "input": {
+        "text": "Flag 🏳️‍🌈 waves.",
+        "cursor": {
+          "utf8": 19,
+          "utf16": 11
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Flag 🏳️‍ waves.",
+        "cursor": {
+          "utf8": 15,
+          "utf16": 9
+        }
+      }
+    },
+    {
+      "id": "rainbow-codepoint-delete",
+      "sentenceId": "rainbow",
+      "profile": "codepoint",
+      "input": {
+        "text": "Flag 🏳️‍🌈 waves.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Flag ️‍🌈 waves.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "rainbow-codepoint-limit",
+      "sentenceId": "rainbow",
+      "profile": "codepoint",
+      "input": {
+        "text": "Flag 🏳️‍🌈 waves.",
+        "cursor": {
+          "utf8": 19,
+          "utf16": 11
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 6
+      },
+      "expected": {
+        "text": "Flag 🏳",
+        "cursor": {
+          "utf8": 9,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "devanagari-grapheme-left",
+      "sentenceId": "devanagari",
+      "profile": "grapheme",
+      "input": {
+        "text": "Read कि aloud.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Read कि aloud.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "devanagari-grapheme-right",
+      "sentenceId": "devanagari",
+      "profile": "grapheme",
+      "input": {
+        "text": "Read कि aloud.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Read कि aloud.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "devanagari-grapheme-backspace",
+      "sentenceId": "devanagari",
+      "profile": "grapheme",
+      "input": {
+        "text": "Read कि aloud.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Read  aloud.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "devanagari-grapheme-delete",
+      "sentenceId": "devanagari",
+      "profile": "grapheme",
+      "input": {
+        "text": "Read कि aloud.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Read  aloud.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "devanagari-grapheme-limit",
+      "sentenceId": "devanagari",
+      "profile": "grapheme",
+      "input": {
+        "text": "Read कि aloud.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 6
+      },
+      "expected": {
+        "text": "Read कि",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 7
+        }
+      }
+    },
+    {
+      "id": "devanagari-codepoint-left",
+      "sentenceId": "devanagari",
+      "profile": "codepoint",
+      "input": {
+        "text": "Read कि aloud.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "left"
+      },
+      "expected": {
+        "text": "Read कि aloud.",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "devanagari-codepoint-right",
+      "sentenceId": "devanagari",
+      "profile": "codepoint",
+      "input": {
+        "text": "Read कि aloud.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "right"
+      },
+      "expected": {
+        "text": "Read कि aloud.",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "devanagari-codepoint-backspace",
+      "sentenceId": "devanagari",
+      "profile": "codepoint",
+      "input": {
+        "text": "Read कि aloud.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "backspace"
+      },
+      "expected": {
+        "text": "Read क aloud.",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 6
+        }
+      }
+    },
+    {
+      "id": "devanagari-codepoint-delete",
+      "sentenceId": "devanagari",
+      "profile": "codepoint",
+      "input": {
+        "text": "Read कि aloud.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      },
+      "operation": {
+        "type": "delete"
+      },
+      "expected": {
+        "text": "Read ि aloud.",
+        "cursor": {
+          "utf8": 5,
+          "utf16": 5
+        }
+      }
+    },
+    {
+      "id": "devanagari-codepoint-limit",
+      "sentenceId": "devanagari",
+      "profile": "codepoint",
+      "input": {
+        "text": "Read कि aloud.",
+        "cursor": {
+          "utf8": 11,
+          "utf16": 7
+        }
+      },
+      "operation": {
+        "type": "limit",
+        "max": 6
+      },
+      "expected": {
+        "text": "Read क",
+        "cursor": {
+          "utf8": 8,
+          "utf16": 6
+        }
+      }
+    }
+  ]
+}

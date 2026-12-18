@@ -1,0 +1,21 @@
+{
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/idiotlabs/grapheme-edit-cases.git"
+  },
+  "bugs": {
+    "url": "https://github.com/idiotlabs/grapheme-edit-cases/issues"
+  },
+  "homepage": "https://github.com/idiotlabs/grapheme-edit-cases#readme",
+  "author": "idiotlabs",
+  "name": "grapheme-edit-cases",
+  "version": "0.1.0",
+  "description": "Unicode editing test cases with UTF-8 and UTF-16 cursor coordinates",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": { ".": "./src/index.js", "./cases.json": "./fixtures/cases.json" },
+  "files": ["src", "fixtures", "tools", "examples", "LICENSE", "README.md"],
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "scripts": { "test": "node --test test/*.test.js && python3 tools/generate.py --check && python3 examples/verify.py", "generate": "python3 tools/generate.py" }
+}
