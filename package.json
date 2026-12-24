@@ -9,13 +9,38 @@
   "homepage": "https://github.com/idiotlabs/grapheme-edit-cases#readme",
   "author": "idiotlabs",
   "name": "grapheme-edit-cases",
-  "version": "0.1.0",
-  "description": "Unicode editing test cases with UTF-8 and UTF-16 cursor coordinates",
+  "version": "0.1.1",
+  "description": "Unicode grapheme and emoji editing test cases for cursor movement, backspace and deletion.",
   "type": "module",
   "main": "./src/index.js",
-  "exports": { ".": "./src/index.js", "./cases.json": "./fixtures/cases.json" },
-  "files": ["src", "fixtures", "tools", "examples", "LICENSE", "README.md"],
-  "engines": { "node": ">=18" },
+  "exports": {
+    ".": "./src/index.js",
+    "./cases.json": "./fixtures/cases.json"
+  },
+  "files": [
+    "src",
+    "fixtures",
+    "tools",
+    "examples",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "license": "MIT",
-  "scripts": { "test": "node --test test/*.test.js && python3 tools/generate.py --check && python3 examples/verify.py", "generate": "python3 tools/generate.py" }
+  "scripts": {
+    "test": "node --test test/*.test.js && python3 tools/generate.py --check && python3 examples/verify.py",
+    "generate": "python3 tools/generate.py"
+  },
+  "keywords": [
+    "unicode",
+    "grapheme-cluster",
+    "grapheme",
+    "emoji",
+    "backspace",
+    "text-editor",
+    "test-fixtures",
+    "intl-segmenter"
+  ]
 }

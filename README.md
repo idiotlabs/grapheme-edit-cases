@@ -1,16 +1,47 @@
 # Grapheme Edit Cases
 
-Synthetic Unicode editing vectors with expected text and cursor positions in UTF-8 bytes and UTF-16 code units. The corpus contains 13 sentences and 130 cases for movement, backspace, forward delete and length limits.
-
-## Install from GitHub
+[![npm version](https://img.shields.io/npm/v/grapheme-edit-cases)](https://www.npmjs.com/package/grapheme-edit-cases) [![CI](https://github.com/idiotlabs/grapheme-edit-cases/actions/workflows/ci.yml/badge.svg)](https://github.com/idiotlabs/grapheme-edit-cases/actions/workflows/ci.yml)
 
 ```sh
-npm install github:idiotlabs/grapheme-edit-cases#v0.1.0
+npm install -D grapheme-edit-cases
 ```
 
-## Install and use
+Unicode editing test cases with UTF-8 and UTF-16 cursor coordinates for backspace, deletion, movement and limits.
 
-Install from a local checkout or packed tarball:
+## Test an editor with Intl.Segmenter
+
+This example checks an independent grapheme backspace handler against the published vectors. Replace the handler with your editor’s implementation. Save as `intl-segmenter.mjs` and run `node intl-segmenter.mjs` in your project.
+
+```js
+import assert from 'node:assert/strict';
+import { loadCases } from 'grapheme-edit-cases';
+
+const segmenter = new Intl.Segmenter('und', { granularity: 'grapheme' });
+
+// Replace this function with the backspace handler from your editor.
+function backspace(text, cursor) {
+  const preceding = cursor > 0 ? segmenter.segment(text).containing(cursor - 1) : null;
+  const start = preceding?.index ?? cursor;
+  const result = text.slice(0, start) + text.slice(cursor);
+  return {
+    text: result,
+    cursor: { utf16: start, utf8: Buffer.byteLength(result.slice(0, start)) }
+  };
+}
+
+const cases = (await loadCases()).filter(c =>
+  c.profile === 'grapheme' && c.operation.type === 'backspace'
+);
+assert.ok(cases.length > 0);
+for (const c of cases) {
+  assert.deepEqual(backspace(c.input.text, c.input.cursor.utf16), c.expected, c.id);
+}
+console.log(`Checked ${cases.length} grapheme backspace cases`);
+```
+
+## Library reference
+
+For a local checkout or packed tarball:
 
 ```sh
 npm install /path/to/grapheme-edit-cases
