@@ -1,5 +1,7 @@
 # Grapheme Edit Cases
 
+[Check emoji backspace with Intl.Segmenter](https://idiotlabs.github.io/oss-tools/guides/emoji-backspace/)
+
 [![npm version](https://img.shields.io/npm/v/grapheme-edit-cases)](https://www.npmjs.com/package/grapheme-edit-cases) [![CI](https://github.com/idiotlabs/grapheme-edit-cases/actions/workflows/ci.yml/badge.svg)](https://github.com/idiotlabs/grapheme-edit-cases/actions/workflows/ci.yml)
 
 ```sh
